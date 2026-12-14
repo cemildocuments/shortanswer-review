@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Cite this anonymous research software when using these experiments."
+type: software
+title: "Q-Balance: Exact Review Trade-offs Across Assessment Questions"
+version: 1.0.0
+date-released: 2026-12-14
+authors:
+  - name: "Anonymous contributors"
+license: MIT
+abstract: "Reproducible budget-matched review allocation experiments with paid question pilots on the SemEval-2013 BEETLE and SciEntsBank student-response corpora."
+keywords:
+  - short-answer grading
+  - human review
+  - review allocation
+  - question-level reliability
+  - selective prediction

@@ -1,0 +1,20 @@
+{
+  "arguments": {
+    "predictions": "shortanswer-review/data/predictions.csv",
+    "calibration": "shortanswer-review/data/calibration_predictions.csv",
+    "output": "shortanswer-review/results_checked",
+    "workers": 6,
+    "primary_seeds": 100,
+    "sensitivity_seeds": 30,
+    "bootstrap_draws": 2000,
+    "primary_pilot": 5,
+    "quick": false
+  },
+  "input_sha256": {
+    "shortanswer-review/data/predictions.csv": "4f86d517a3283b46783df80b620fa300b33d244e5da961d3ebebb7be0284c2f5",
+    "shortanswer-review/data/calibration_predictions.csv": "a18e8100dac562640051943dcaef47ddf746b1f2b3c1f392481700afe24b6a97"
+  },
+  "python": "3.12.1 (v3.12.1:2305ca5144, Dec  7 2023, 17:23:38) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "numpy": "1.26.3",
+  "pandas": "2.2.1"
+}

@@ -1,0 +1,19 @@
+{
+  "analysis_status": "Post-hoc explanatory diagnostic; no policy parameters changed",
+  "seeds": [
+    820000,
+    820099
+  ],
+  "seed_count": 100,
+  "primary_condition": "Official unseen questions, five pilot labels per question, 30% total review",
+  "brier_domain": "All nonpilot responses, including those subsequently selected for review",
+  "calibration_bias_definition": "Predicted error probability minus observed error fraction",
+  "estimated_worst_definition": "Maximum question sum of posterior error probabilities divided by original question size",
+  "actual_worst_definition": "Maximum question count of remaining benchmark disagreements divided by original question size",
+  "no_pilot_policy_note": "Posterior estimates shown for global_uncertainty are explanatory evaluations using the diagnostic pilot; global_uncertainty never receives pilot labels for selection. Shared-pilot policy comparisons are preferred for risk-accuracy interpretation.",
+  "uncertainty": "Standard deviations across pilot seeds; no independent educational replications",
+  "input_sha256": {
+    "predictions.csv": "4f86d517a3283b46783df80b620fa300b33d244e5da961d3ebebb7be0284c2f5",
+    "calibration_predictions.csv": "a18e8100dac562640051943dcaef47ddf746b1f2b3c1f392481700afe24b6a97"
+  }
+}

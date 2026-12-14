@@ -1,0 +1,8 @@
+corpus,split,responses,questions,correct
+beetle,train,3941,47,1665
+beetle,ua,439,47,176
+beetle,uq,819,9,344
+scientsbank,train,4969,135,2008
+scientsbank,ua,540,135,233
+scientsbank,ud,4562,46,1917
+scientsbank,uq,733,15,301

@@ -1,0 +1,289 @@
+{
+  "seed": 2407,
+  "outer_folds": 4,
+  "inner_folds": 3,
+  "C_grid": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "selection_metric": "mean held-question fold log loss",
+  "training": [
+    {
+      "corpus": "beetle",
+      "model": "lexical",
+      "fold": 0,
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.668374109712364,
+        "0.1": 1.0715478784493113,
+        "1.0": 1.9663909565151432
+      },
+      "train_questions": 35,
+      "holdout_questions": 12
+    },
+    {
+      "corpus": "beetle",
+      "model": "lexical",
+      "fold": 1,
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.6039065183647095,
+        "0.1": 0.9635242802898275,
+        "1.0": 1.7657362496024964
+      },
+      "train_questions": 36,
+      "holdout_questions": 11
+    },
+    {
+      "corpus": "beetle",
+      "model": "lexical",
+      "fold": 2,
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.6563433355178661,
+        "0.1": 1.076548786711081,
+        "1.0": 2.0345730611126855
+      },
+      "train_questions": 35,
+      "holdout_questions": 12
+    },
+    {
+      "corpus": "beetle",
+      "model": "lexical",
+      "fold": 3,
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.6774238793143962,
+        "0.1": 1.0983498256289337,
+        "1.0": 2.0811909964802804
+      },
+      "train_questions": 35,
+      "holdout_questions": 12
+    },
+    {
+      "corpus": "beetle",
+      "model": "lexical",
+      "fold": "final",
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.651272507161852,
+        "0.1": 1.0706354229658388,
+        "1.0": 1.9445192501970496
+      },
+      "train_questions": 47
+    },
+    {
+      "corpus": "beetle",
+      "model": "semantic",
+      "fold": 0,
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.5193155906932131,
+        "0.1": 0.9249616830841241,
+        "1.0": 2.396822046525717
+      },
+      "train_questions": 35,
+      "holdout_questions": 12
+    },
+    {
+      "corpus": "beetle",
+      "model": "semantic",
+      "fold": 1,
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.4872500698751696,
+        "0.1": 0.8029956584681762,
+        "1.0": 1.9066674177696312
+      },
+      "train_questions": 36,
+      "holdout_questions": 11
+    },
+    {
+      "corpus": "beetle",
+      "model": "semantic",
+      "fold": 2,
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.4863525351406004,
+        "0.1": 0.775774283997177,
+        "1.0": 1.899731358224364
+      },
+      "train_questions": 35,
+      "holdout_questions": 12
+    },
+    {
+      "corpus": "beetle",
+      "model": "semantic",
+      "fold": 3,
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.48964243546356867,
+        "0.1": 0.7997639731602121,
+        "1.0": 1.8341789537188606
+      },
+      "train_questions": 35,
+      "holdout_questions": 12
+    },
+    {
+      "corpus": "beetle",
+      "model": "semantic",
+      "fold": "final",
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.47743649068662225,
+        "0.1": 0.7405716363194289,
+        "1.0": 1.6447247289164881
+      },
+      "train_questions": 47
+    },
+    {
+      "corpus": "scientsbank",
+      "model": "lexical",
+      "fold": 0,
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.9820209615893546,
+        "0.1": 1.4157725379227593,
+        "1.0": 1.9447790024368132
+      },
+      "train_questions": 102,
+      "holdout_questions": 33
+    },
+    {
+      "corpus": "scientsbank",
+      "model": "lexical",
+      "fold": 1,
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.9724281085160641,
+        "0.1": 1.3814889994986104,
+        "1.0": 1.8700057558115903
+      },
+      "train_questions": 102,
+      "holdout_questions": 33
+    },
+    {
+      "corpus": "scientsbank",
+      "model": "lexical",
+      "fold": 2,
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.9621860981631537,
+        "0.1": 1.3826024404358377,
+        "1.0": 1.8897820436230806
+      },
+      "train_questions": 101,
+      "holdout_questions": 34
+    },
+    {
+      "corpus": "scientsbank",
+      "model": "lexical",
+      "fold": 3,
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.951733587638551,
+        "0.1": 1.3796218177821284,
+        "1.0": 1.8990976884007946
+      },
+      "train_questions": 100,
+      "holdout_questions": 35
+    },
+    {
+      "corpus": "scientsbank",
+      "model": "lexical",
+      "fold": "final",
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 1.029523756757612,
+        "0.1": 1.5024151826863736,
+        "1.0": 2.0741871754283294
+      },
+      "train_questions": 135
+    },
+    {
+      "corpus": "scientsbank",
+      "model": "semantic",
+      "fold": 0,
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.7455942565258046,
+        "0.1": 1.3507905525690702,
+        "1.0": 3.2144269599311364
+      },
+      "train_questions": 102,
+      "holdout_questions": 33
+    },
+    {
+      "corpus": "scientsbank",
+      "model": "semantic",
+      "fold": 1,
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.7280155672069655,
+        "0.1": 1.2337553638615886,
+        "1.0": 2.720235220132008
+      },
+      "train_questions": 102,
+      "holdout_questions": 33
+    },
+    {
+      "corpus": "scientsbank",
+      "model": "semantic",
+      "fold": 2,
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.7359112818163877,
+        "0.1": 1.249216354068313,
+        "1.0": 2.7529809557384888
+      },
+      "train_questions": 101,
+      "holdout_questions": 34
+    },
+    {
+      "corpus": "scientsbank",
+      "model": "semantic",
+      "fold": 3,
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.7453297640288875,
+        "0.1": 1.3245825278509349,
+        "1.0": 3.010888793420429
+      },
+      "train_questions": 100,
+      "holdout_questions": 35
+    },
+    {
+      "corpus": "scientsbank",
+      "model": "semantic",
+      "fold": "final",
+      "C": 0.01,
+      "validation_logloss": {
+        "0.01": 0.7203133559236221,
+        "0.1": 1.0900012418720488,
+        "1.0": 1.583092047540697
+      },
+      "train_questions": 135
+    }
+  ],
+  "encoder": {
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "44eb4044493a3c34bc6d7faae1a71ec76665ebc6",
+    "embedding_dimension": 384,
+    "feature_dimension": 778,
+    "unique_embedded_texts": 15329,
+    "text_digest": "33f0131df7ac6d4e14567246793fd81d13984d425372623bbf56a4a9e309dd04",
+    "device": "cpu"
+  },
+  "elapsed_seconds": 61.225690841674805,
+  "software": {
+    "numpy": "1.26.3",
+    "pandas": "2.2.1",
+    "scipy": "1.11.4",
+    "sklearn": "1.4.0",
+    "torch": "2.4.1",
+    "sentence_transformers": "2.5.1"
+  },
+  "cpu_threads": 6,
+  "interpretation": "Reference-label classification; no causal learning-effect or independent human-rater equivalence claim."
+}

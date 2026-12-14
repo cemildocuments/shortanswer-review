@@ -1,0 +1,12 @@
+{
+  "source_url": "https://github.com/myrosia/semeval-2013-task7",
+  "archive_sha256": "57c14e5c260d8cfd774f3fb954985d94bcfa3407029bfe585179650b907dbf9b",
+  "record_count": 16003,
+  "records_sha256": "6cd41e1864197c05eb98a88b4fd21bd2fefb001de61fc58498942144e75c2ebf",
+  "binary_mapping": "correct=1; all other original labels=0",
+  "skipped_xml": [],
+  "student_identifier_caution": "answer_id is retained exactly; it is not asserted to identify a globally unique learner.",
+  "data_license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+  "source_commit": "5157c69f914e8c581045c03e98f96398d40a91b8",
+  "selection": "Core XML files only; Extra annotation mirrors and reliability rater files are not benchmark records."
+}

@@ -1,0 +1,5 @@
+corpus,model,tau,source_error
+beetle,lexical,0.5,0.2680111618467783
+beetle,semantic,0.25,0.21905124302384577
+scientsbank,lexical,0.5,0.38963782696177063
+scientsbank,semantic,0.5,0.3387323943661972

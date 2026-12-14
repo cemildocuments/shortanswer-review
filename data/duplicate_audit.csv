@@ -1,0 +1,8 @@
+corpus,split,within_split_exact_duplicates,train_overlap_responses
+beetle,train,46,0
+beetle,ua,0,10
+beetle,uq,0,17
+scientsbank,train,142,0
+scientsbank,ua,1,25
+scientsbank,ud,332,0
+scientsbank,uq,30,0

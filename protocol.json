@@ -1,0 +1,84 @@
+{
+  "protocol_version": "1.0",
+  "status": "specified before acquiring test predictions",
+  "study": "Question-aware allocation of human review in short-answer grading",
+  "primary_question": "At a fixed total marking budget, can pilot-informed minimax allocation reduce concentration of residual machine grading errors across assessment questions?",
+  "data": "Original SemEval-2013 Task 7 five-way release, binary correct versus all other labels",
+  "primary_splits": [
+    "unseen_questions"
+  ],
+  "secondary_splits": [
+    "unseen_domains",
+    "unseen_answers"
+  ],
+  "models": [
+    "lexical",
+    "semantic"
+  ],
+  "primary_budget_fraction": 0.3,
+  "budget_fractions": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6
+  ],
+  "primary_pilot_per_question": 5,
+  "sensitivity_pilots_per_question": [
+    0,
+    2,
+    10
+  ],
+  "primary_seeds": 100,
+  "sensitivity_seeds": 30,
+  "seed_start": 820000,
+  "pilot_sampling": "Simple random sampling without replacement separately within every question; use min(pilot_per_question,n_question). Pilots are reviewed and charged to the total budget. If pilot cost exceeds floor(budget_fraction*N), the pilot-dependent policy is unavailable; do not reduce pilot count retrospectively.",
+  "total_budget": "floor(budget_fraction*N), identical within every model/corpus/split and policy comparison; all pilots and subsequent reviews count; residual predictions for reviewed answers are replaced with benchmark labels",
+  "risk_calibration": "Use only question-held-out predictions from the official training split. Never use test labels outside the preselected random pilot.",
+  "methods": [
+    "random_review",
+    "global_uncertainty",
+    "global_error",
+    "pilot_global_error",
+    "pilot_question_quota",
+    "pilot_base_rate_minimax",
+    "pilot_minimax",
+    "oracle_minimax"
+  ],
+  "primary_outcomes": [
+    "worst_question_error",
+    "top20_question_error"
+  ],
+  "secondary_outcomes": [
+    "pooled_error",
+    "macro_question_error",
+    "fraction_questions_above_20pct",
+    "false_correct_per_answer",
+    "false_incorrect_per_answer"
+  ],
+  "error_denominator": "Original number of responses to each question, including all pilot/reviewed responses, with corrected reviewed answers contributing zero residual error",
+  "top20_definition": "Mean of the largest ceil(0.2*Q) per-question residual error rates",
+  "uncertainty": "Paired question-resampling percentile intervals for differences in metrics averaged across shared pilot seeds. Seeds are repeated policy replays, not independent educational samples. Also report across-seed standard deviations. Intervals describe sensitivity to benchmark question composition.",
+  "bootstrap_draws": 2000,
+  "sensitivity_min_question_responses": 10,
+  "oracle": "Uses unavailable true machine errors as ranking scores; identified only as a retrospective allocation reference, never an operational policy",
+  "interpretation": "Retrospective label-correction replay; benchmark labels stand in for ideal human adjudication. No new teacher study, grading-time observation, student learning effect, demographic fairness claim, or prospective reliability guarantee.",
+  "selection_rule": "Report all prespecified model/corpus/split combinations, including infeasible or unfavorable results; no choosing the most favorable pilot size after evaluation",
+  "amendments": [
+    {
+      "version": "1.1",
+      "timing": "before test predictions or outcomes available",
+      "changes": "Add random review baseline and hypothetical independent reviewer error sensitivity at 2% and 5%; latter is an expected-error scenario, not measured human behavior."
+    },
+    {
+      "version": "1.2",
+      "timing": "after source-data content audit, before evaluation of test predictions",
+      "changes": "Add a secondary exclusion replay for official test responses whose exact question+answer content hash also occurs in source training; keep official partitions as primary. Triggered by17 Beetle UQ overlaps identified in provenance audit; no change to model or primary parameters."
+    }
+  ],
+  "reviewer_error_scenarios": [
+    0.02,
+    0.05
+  ]
+}
